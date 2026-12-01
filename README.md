@@ -1,5 +1,5 @@
 - 👋 Hi, I’m Merwan
-- 👀 I’m interested in Machine LearningEngineering 
+- 👀 I’m interested in Machine Learning Engineering 
 - 🌱 I’m studying at CentraleSupelec
 
 
