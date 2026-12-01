@@ -1,7 +1,6 @@
-- 👋 Hi, I'm Merwan
-- 💼 Machine Learning Engineer
-- 🎓 CentraleSupélec graduate
-- 🔭 Interested in MLOps, deep learning and putting models in production
+👋 Hi, I’m Merwan
+- 👀 I’m interested in Machine Learning Engineering 
+- 🌱 I’m studying at CentraleSupelec
 
 # 💻 Tech Stack
 
